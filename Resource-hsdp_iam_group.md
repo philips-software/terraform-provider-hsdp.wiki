@@ -1,0 +1,60 @@
+Provides a resource for managing HSDP IAM groups
+
+## Example Usage
+
+The following example creates a group
+
+```
+resource "hsdp_iam_group" "tdr_users" {
+  managing_organization = "${hsdp_iam_org.devorg.id}"
+  name                  = "TDR Users"
+  description           = "Group for TDR Users with Contract and Dataitem roles"
+  roles                 = ["${hsdp_iam_role.TDRALL.id}"]
+}
+```
+
+This assumes a role definition exists example:
+
+```
+resource "hsdp_iam_role" "TDRALL" {
+  name        = "TDRALL"
+  description = "Role for TDR users with ALL access"
+
+  permissions = [
+    "DATAITEM.CREATEONBEHALF",
+    "DATAITEM.READ",
+    "DATAITEM.DELETEONBEHALF",
+    "DATAITEM.DELETE",
+    "CONTRACT.CREATE",
+    "DATAITEM.READONBEHALF",
+    "CONTRACT.READ",
+    "DATAITEM.CREATE",
+  ]
+
+  managing_organization = "${hsdp_iam_org.devorg.id}"
+}
+```
+
+## Argument Reference
+
+The following arguments are supported:
+
+* `name` - (Required) The name of the group
+* `description` - (Required) The description of the group
+* `roles` - (Required) The list of role IDS to assign to this group
+* `managing_organization` - (Required) The managing organization ID
+
+
+## Attributes Reference
+
+The following attributes are exported:
+
+* `id` - The GUID of the group
+
+## Import
+
+An existing group can be imported using `terraform import hsdp_iam_group`, e.g.
+
+```
+$ terraform import hsdp_iam_grouo.mygroup a-guid
+```
