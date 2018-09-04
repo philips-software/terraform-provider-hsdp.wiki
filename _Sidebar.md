@@ -15,3 +15,4 @@
 * [hsdp_iam_client](Resource-hsdp_iam_client)
 * [hsdp_iam_role](Resource-hsdp_iam_role)
 * [hsdp_iam_group](Resource-hsdp_iam_group)
+* [hsdp_iam_permission](Resource-hsdp_iam_permission)
