@@ -1,5 +1,3 @@
-# HSDP Provider
-
 The HSDP provider is used to interact with a HSDP IAM instance to perform adminstrative configuration of platform 
 resources.
 
