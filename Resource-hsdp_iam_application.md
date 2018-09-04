@@ -30,7 +30,7 @@ The following attributes are exported:
 
 ## Import
 
-An application can be imported using `terraform import hsdp_iam_application`, e.g.
+An existing application can be imported using `terraform import hsdp_iam_application`, e.g.
 
 ```
 $ terraform import hsdp_iam_application.myapp a-guid
