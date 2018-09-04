@@ -1,6 +1,6 @@
 ## Index ##
 
-* [Provider]
+* [Provider](Provider)
 
 ### Data Sources ###
 
