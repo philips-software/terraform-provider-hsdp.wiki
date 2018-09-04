@@ -39,7 +39,7 @@ The following attributes are exported:
 
 ## Import
 
-And Organization can be imported using the `hsdp_iam_org`, e.g.
+An Organization can be imported using `terraform import hsdp_iam_org`, e.g.
 
 ```
 $ terraform import hsdp_iam_org.myorg a-guid
