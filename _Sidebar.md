@@ -16,3 +16,4 @@
 * [hsdp_iam_permission](Resource-hsdp_iam_permission)
 * [hsdp_iam_proposition](Resource-hsdp_iam_proposition)
 * [hsdp_iam_role](Resource-hsdp_iam_role)
+* [hsdp_iam_user](Resource-hsdp_iam_user)
