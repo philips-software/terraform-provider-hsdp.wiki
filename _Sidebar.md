@@ -1,6 +1,6 @@
 ## Index ##
 
-* [Provider](../)
+* [Provider](https://github.com/philips-software/terraform-provider-hsdp/wiki)
 
 ### Data Sources ###
 
