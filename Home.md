@@ -11,7 +11,7 @@ resources.
 
 Use the navigation to the right to read about the available resources.
 
-## Example Usage
+## Configuring the provider
 
 ```
 # Set the variable values in *.tfvars file
