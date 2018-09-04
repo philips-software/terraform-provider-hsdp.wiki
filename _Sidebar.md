@@ -1,6 +1,6 @@
 ## Index ##
 
-* [Provider](HSDP Provider)
+* [Provider](Provider)
 
 ### Data Sources ###
 
