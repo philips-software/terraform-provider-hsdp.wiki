@@ -4,6 +4,9 @@
 
 ### Data Sources ###
 
+* [hsdp_iam_user](Data-hsdp_iam_user)
+* [hsdp_iam_introspect](hsdp_iam_introspect)
+
 ### Resources ###
 
 * [hsdp_iam_org](hsdp_iam_org)
