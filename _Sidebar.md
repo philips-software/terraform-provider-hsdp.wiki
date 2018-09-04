@@ -7,3 +7,4 @@
 ### Resources ###
 
 * [hsdp_iam_org](hsdp_iam_org)
+* [hsdp_iam_client](hsdp_iam_client)
