@@ -10,6 +10,7 @@ resource "hsdp_iam_group" "tdr_users" {
   name                  = "TDR Users"
   description           = "Group for TDR Users with Contract and Dataitem roles"
   roles                 = ["${hsdp_iam_role.TDRALL.id}"]
+  users                 = ["${hsdp_iam_user.admin.id}", "${hsdp_iam_user.developer.id}"]
 }
 ```
 
@@ -43,7 +44,7 @@ The following arguments are supported:
 * `description` - (Required) The description of the group
 * `roles` - (Required) The list of role IDS to assign to this group
 * `managing_organization` - (Required) The managing organization ID
-
+* `users` - (Optional) The list of user IDs to include in this group. The provider only manages this list of users. Existing users added by others means to the group by the provider. 
 
 ## Attributes Reference
 
