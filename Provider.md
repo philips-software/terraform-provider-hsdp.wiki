@@ -3,7 +3,7 @@
 The HSDP provider is used to interact with a HSDP IAM instance to perform adminstrative configuration of platform 
 resources.
 
-Use the navigation to the left to read about the available resources.
+Use the navigation to the right to read about the available resources.
 
 ## Example Usage
 
