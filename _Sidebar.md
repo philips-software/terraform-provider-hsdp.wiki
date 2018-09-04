@@ -13,4 +13,5 @@
 * [hsdp_iam_proposition](Resource-hsdp_iam_proposition)
 * [hsdp_iam_application](Resource-hsdp_iam_application)
 * [hsdp_iam_client](Resource-hsdp_iam_client)
+* [hsdp_iam_role](Resource-hsdp_iam_role)
 * [hsdp_iam_group](Resource-hsdp_iam_group)
