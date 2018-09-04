@@ -1,5 +1,3 @@
-# hsdp\_iam\_client
-
 Provides a resource for managing HSDP IAM client of an application under a proposition.
 
 ## Example Usage
