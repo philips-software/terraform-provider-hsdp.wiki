@@ -44,7 +44,7 @@ The following arguments are supported:
 * `description` - (Required) The description of the group
 * `roles` - (Required) The list of role IDS to assign to this group
 * `managing_organization` - (Required) The managing organization ID
-* `users` - (Optional) The list of user IDs to include in this group. The provider only manages this list of users. Existing users added by others means to the group by the provider. 
+* `users` - (Optional) The list of user IDs to include in this group. The provider only manages this list of users. Existing users added by others means to the group by the provider. It is not practical to manage hundreds or thousands of users this way of course.
 
 ## Attributes Reference
 
