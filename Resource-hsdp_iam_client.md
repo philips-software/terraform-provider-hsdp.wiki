@@ -13,6 +13,11 @@ resource "hsdp_iam_client" "testclient" {
   password            = "Password@123"
   application_id      = "${hsdp_iam_application.testtapp.id}"
   global_reference_id = "some-ref-here"
+  
+  scopes = [ "cn", "introspect", "email", "profile" ]
+
+  default_scopes = [ "cn", "introspect" ]
+
 
   redirection_uris = [
     "https://foo.bar/auth",
@@ -35,6 +40,8 @@ The following arguments are supported:
 * `application_id` - (Required) the application ID (GUID) to attach this client to
 * `global_reference_id` - (Required) Reference identifier defined by the provisioning user. This reference Identifier will be carried over to identify the provisioned resource across deployment instances (ClientTest, Production). Invalid Characters:- "[&+’";=?()\[\]<>]
 * `response_types` - (Required) Array. Examples of response types are "code id\_token", "token id\_token", etc.
+* `scopes` - (Required) Array. List of supported scopes for this client
+* `default_scopes` - (Required) Array. Default scopes. You do not have to specify these explicitly when requesting a token
 * `redirection_uris` - (Required) Array of valid RedirectionURIs for this client
 
 ## Attributes Reference
