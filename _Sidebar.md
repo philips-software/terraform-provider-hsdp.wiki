@@ -4,16 +4,16 @@
 
 ### Data Sources ###
 
-* [hsdp_iam_introspect](Datasource-hsdp_iam_introspect)
-* [hsdp_iam_user](Datasource-hsdp_iam_user)
+* [hsdp\_iam\_introspect](Datasource-hsdp_iam_introspect)
+* [hsdp\_iam\_user](Datasource-hsdp_iam_user)
 
 ### Resources ###
 
-* [hsdp_iam_application](Resource-hsdp_iam_application)
-* [hsdp_iam_client](Resource-hsdp_iam_client)
-* [hsdp_iam_group](Resource-hsdp_iam_group)
-* [hsdp_iam_org](Resource-hsdp_iam_org)
-* [hsdp_iam_permission](Resource-hsdp_iam_permission)
-* [hsdp_iam_proposition](Resource-hsdp_iam_proposition)
-* [hsdp_iam_role](Resource-hsdp_iam_role)
-* [hsdp_iam_user](Resource-hsdp_iam_user)
+* [hsdp\_iam\_application](Resource-hsdp_iam_application)
+* [hsdp\_iam\_client](Resource-hsdp_iam_client)
+* [hsdp\_iam\_group](Resource-hsdp_iam_group)
+* [hsdp\_iam\_org](Resource-hsdp_iam_org)
+* [hsdp\_iam\_permission](Resource-hsdp_iam_permission)
+* [hsdp\_iam\_proposition](Resource-hsdp_iam_proposition)
+* [hsdp\_iam\_role](Resource-hsdp_iam_role)
+* [hsdp\_iam\_user](Resource-hsdp_iam_user)
