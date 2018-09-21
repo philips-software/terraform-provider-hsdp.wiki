@@ -32,6 +32,7 @@ The following arguments are supported:
 * `description` - (Required) The description of the group
 * `permissions` - (Required) The list of permission to assign to this role
 * `managing_organization` - (Required) The managing organization ID of this role
+* `ticket_protection` - (Optional) Defaults to true. Set to false to remove e.g. `CLIENT.SCOPES` permission which is only addable using a HSDP support ticket. 
 
 
 ## Attributes Reference
