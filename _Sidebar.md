@@ -11,6 +11,7 @@
 
 * [hsdp\_iam\_application](Resource-hsdp_iam_application)
 * [hsdp\_iam\_client](Resource-hsdp_iam_client)
+* [hsdp\_iam\_service](Resource-hsdp_iam_service)
 * [hsdp\_iam\_group](Resource-hsdp_iam_group)
 * [hsdp\_iam\_org](Resource-hsdp_iam_org)
 * [hsdp\_iam\_permission](Resource-hsdp_iam_permission)
