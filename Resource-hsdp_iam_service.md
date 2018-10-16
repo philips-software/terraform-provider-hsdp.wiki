@@ -8,7 +8,7 @@ The following example creates a service
 resource "hsdp_iam_service" "testservice" {
   name                = "TESTSERVICE"
   description         = "Test service"
-  application_id      = "${hsdp_iam_application.testtapp.id}"
+  application_id      = "${var.app_id}"
 }
 ```
 
