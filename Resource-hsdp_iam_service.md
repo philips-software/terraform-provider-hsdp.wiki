@@ -10,6 +10,8 @@ resource "hsdp_iam_service" "testservice" {
   description         = "Test service"
   application_id      = "${var.app_id}"
 
+  validity            = 12
+
   scopes              = ["openid"]
   default_scopes      = ["openid"]
 }
@@ -23,6 +25,7 @@ The following arguments are supported:
 * `description` - (Required) The description of the service
 * `application_id` - (Required) the application ID (GUID) to attach this service to
 * `scopes` - (Required) Array. List of supported scopes for this service. Minimum: ["openid"]
+* `validity` - (Optional) Integer. Validity of service (in months). Minimum: 1, Maximum: 600, Default: 12
 * `default_scopes` - (Required) Array. Default scopes. You do not have to specify these explicitly when requesting a token. Minimum: ["openid"]
 
 ## Attributes Reference
