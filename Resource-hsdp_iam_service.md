@@ -9,6 +9,9 @@ resource "hsdp_iam_service" "testservice" {
   name                = "TESTSERVICE"
   description         = "Test service"
   application_id      = "${var.app_id}"
+
+  scopes              = ["openid"]
+  default_scopes      = ["openid"]
 }
 ```
 
@@ -19,8 +22,8 @@ The following arguments are supported:
 * `name` - (Required) The name of the service
 * `description` - (Required) The description of the service
 * `application_id` - (Required) the application ID (GUID) to attach this service to
-* `scopes` - (Optional) Array. List of supported scopes for this service
-* `default_scopes` - (Optional) Array. Default scopes. You do not have to specify these explicitly when requesting a token
+* `scopes` - (Required) Array. List of supported scopes for this service. Minimum: ["openid"]
+* `default_scopes` - (Required) Array. Default scopes. You do not have to specify these explicitly when requesting a token. Minimum: ["openid"]
 
 ## Attributes Reference
 
