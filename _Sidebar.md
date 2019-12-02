@@ -7,6 +7,7 @@
 * [hsdp\_iam\_introspect](Datasource-hsdp_iam_introspect)
 * [hsdp\_iam\_user](Datasource-hsdp_iam_user)
 * [hsdp\_iam\_permissions](Datsource-hsdp_iam_permissions)
+* [hsdp\_credentials\_access](Datasource-hsdp_credentials_access)
 
 ### Resources ###
 
