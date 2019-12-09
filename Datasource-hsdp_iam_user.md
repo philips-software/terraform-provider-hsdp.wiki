@@ -1,4 +1,4 @@
-Provides details of a given HSDP IAM user
+Provides details of a given HSDP IAM user. Note that it is not recommended to do extensive user management via the provider. Typically it is used to manage test users. Please use the Self service IAM UI that HSDP provides for day to day user management.
 
 ## Example Usage
 
