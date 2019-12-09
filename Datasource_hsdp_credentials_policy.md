@@ -27,7 +27,7 @@ The following arguments are supported:
 * `password` - (Optional) The password of `username`
 * `filter` - (Required) The filter conditions block for selecting policies
 
-### Filter options
+### filter options
 * `product_key` - (Required) The product key under which to search for policies 
 * `id` - (Optional) The id (uuid) of the filter 
 * `managing_org` - (Optional) Finds policies under `managing_org` (uuid)
