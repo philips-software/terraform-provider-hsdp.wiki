@@ -21,4 +21,5 @@
 * [hsdp\_iam\_proposition](Resource-hsdp_iam_proposition)
 * [hsdp\_iam\_role](Resource-hsdp_iam_role)
 * [hsdp\_iam\_user](Resource-hsdp_iam_user)
+* [hsdp\_iam\_mfa\_policy](Resource-hsdp_iam_mfa_policy)
 * [hsdp\_credentials\_policy](Resource-hsdp_credentials_policy)
