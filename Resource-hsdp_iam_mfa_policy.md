@@ -29,7 +29,7 @@ The following arguments are supported:
 
 * `type` - (Required) the OTP type. Valid values: [`SOFT_OTP` | `SERVER_OTP`]
 * `user` - (Required) The user UUID to attach this policy to. Conficts with `organization`
-* `organization` - (Required) The organization to attach this policy to. Coinflicts with `user`
+* `organization` - (Required) The organization to attach this policy to. Conflicts with `user`
 * `active` - (Required) Defaults to true. Set to false to disable MFA for the subject. 
 * `name` - (Optional) The name of the policy
 * `description` - (Optional) The description of the policy
