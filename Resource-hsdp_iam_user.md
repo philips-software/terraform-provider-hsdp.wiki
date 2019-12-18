@@ -1,5 +1,7 @@
 Provides a resource for managing HSDP IAM application under a proposition. When a new user is created an invitation email is triggered with a validity of 24 hours. If the user fails to activate his/her account within this time period the account will be removed in the backend and the resource should be removed or cleared from tfstate.
 
+>Typically this resource is used to only test account. We highly recommend using the IAM Self serviceUI which HSDP provides for day to day user management tasks
+
 ## Example Usage
 
 The following example creates a user. 
