@@ -24,7 +24,7 @@ resource "hsdp_iam_client" "testclient" {
     "https://testapp.cloud.pcftest.com/auth",
   ]
 
-  response_types = ["code id_token"]
+  response_types = ["code", "id_token"]
 }
 ```
 
