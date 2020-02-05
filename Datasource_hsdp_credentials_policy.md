@@ -1,5 +1,7 @@
 Gets information on defined S3 Credential policies
 
+> This resource is only available when `credentials_url` is set in the provider config
+
 ## Example Usage
 
 ```
