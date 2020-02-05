@@ -1,5 +1,7 @@
 Provides a resource for managing HSDP S3 Credentials policies
 
+> This resource is only available when `credentials_url` is set in the provider config
+
 ## Example Usage
 
 The following example creates a new policy
