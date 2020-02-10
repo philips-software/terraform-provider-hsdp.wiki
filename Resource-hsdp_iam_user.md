@@ -2,6 +2,9 @@ Provides a resource for managing HSDP IAM application under a proposition. When 
 
 >Typically this resource is used to only test account. We highly recommend using the IAM Self serviceUI which HSDP provides for day to day user management tasks
 
+> This resource is marked as **deprecated**
+
+
 ## Example Usage
 
 The following example creates a user. 
