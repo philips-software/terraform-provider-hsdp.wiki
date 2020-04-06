@@ -6,11 +6,12 @@ The following example creates a group
 
 ```
 resource "hsdp_iam_group" "tdr_users" {
-  managing_organization = "${hsdp_iam_org.devorg.id}"
+  managing_organization = hsdp_iam_org.devorg.id
   name                  = "TDR Users"
   description           = "Group for TDR Users with Contract and Dataitem roles"
-  roles                 = ["${hsdp_iam_role.TDRALL.id}"]
-  users                 = ["${hsdp_iam_user.admin.id}", "${hsdp_iam_user.developer.id}"]
+  roles                 = [hsdp_iam_role.TDRALL.id]
+  users                 = [hsdp_iam_user.admin.id, hsdp_iam_user.developer.id]
+  services              = [hsdp_iam_service.test.id]
 }
 ```
 
@@ -32,7 +33,7 @@ resource "hsdp_iam_role" "TDRALL" {
     "DATAITEM.CREATE",
   ]
 
-  managing_organization = "${hsdp_iam_org.devorg.id}"
+  managing_organization = hsdp_iam_org.devorg.id
 }
 ```
 
@@ -45,6 +46,7 @@ The following arguments are supported:
 * `roles` - (Required) The list of role IDS to assign to this group
 * `managing_organization` - (Required) The managing organization ID
 * `users` - (Optional) The list of user IDs to include in this group. The provider only manages this list of users. Existing users added by others means to the group by the provider. It is not practical to manage hundreds or thousands of users this way of course.
+* `services` - (Optional) The list of service identity IDs to include in this group. See `hsdp_iam_service`
 
 ## Attributes Reference
 
@@ -57,5 +59,5 @@ The following attributes are exported:
 An existing group can be imported using `terraform import hsdp_iam_group`, e.g.
 
 ```
-$ terraform import hsdp_iam_grouo.mygroup a-guid
+$ terraform import hsdp_iam_group.mygroup a-guid
 ```
