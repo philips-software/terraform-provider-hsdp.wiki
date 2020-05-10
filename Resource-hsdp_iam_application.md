@@ -4,7 +4,7 @@ Provides a resource for managing HSDP IAM application under a proposition.
 
 The following example creates an application
 
-```
+```hcl
 resource "hsdp_iam_application" "testapp" {
   name                = "TESTAPP"
   description         = "Test application"
@@ -32,6 +32,6 @@ The following attributes are exported:
 
 An existing application can be imported using `terraform import hsdp_iam_application`, e.g.
 
-```
+```shell
 $ terraform import hsdp_iam_application.myapp a-guid
 ```
