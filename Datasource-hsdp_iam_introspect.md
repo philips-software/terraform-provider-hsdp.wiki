@@ -8,7 +8,7 @@ data "hsdp_iam_introspect" "admin" {}
 
 ```
 output "admins_org" {
-   value = "${data.hsdp_iam_introspect.admin.managing_organization}"
+   value = data.hsdp_iam_introspect.admin.managing_organization
 }
 ```
 
