@@ -4,7 +4,7 @@ Gets information on defined S3 Credential policies
 
 ## Example Usage
 
-```
+```hcl
 data "hsdp_credentials_policy" "my_org_policies" {
    product_key = var.product_key
    username = "my_iam_login"
@@ -16,9 +16,9 @@ data "hsdp_credentials_policy" "my_org_policies" {
 }
 ```
 
-```
+```hcl
 output "s3_credential_policies_my_org" {
-   value = "${data.hsdp_credentials_policy.my_org_policies.policies}"
+   value = data.hsdp_credentials_policy.my_org_policies.policies
 }
 ```
 ## Argument Reference
