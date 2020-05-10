@@ -2,11 +2,11 @@ Introspects the ORG admin account in use by the provider
 
 ## Example Usage
 
-```
+```hcl
 data "hsdp_iam_introspect" "admin" {}
 ```
 
-```
+```hcl
 output "admins_org" {
    value = data.hsdp_iam_introspect.admin.managing_organization
 }
