@@ -4,7 +4,7 @@ Provides a resource for managing HSDP IAM roles
 
 The following example creates a role
 
-```
+```hcl
 resource "hsdp_iam_role" "TDRALL" {
   name        = "TDRALL"
   description = "Role for TDR users with ALL access"
@@ -20,7 +20,7 @@ resource "hsdp_iam_role" "TDRALL" {
     "DATAITEM.CREATE",
   ]
 
-  managing_organization = "${hsdp_iam_org.testdev.id}"
+  managing_organization = hsdp_iam_org.testdev.id
 }
 ```
 
@@ -45,6 +45,6 @@ The following attributes are exported:
 
 An existing role can be imported using `terraform import hsdp_iam_role`, e.g.
 
-```
+```shell
 $ terraform import hsdp_iam_role.myrole a-guid
 ```
