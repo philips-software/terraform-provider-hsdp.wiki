@@ -4,11 +4,11 @@ Provides a resource for managing HSDP IAM proposition belonging to an Organizati
 
 The following example creates an application
 
-```
+```hcl
 resource "hsdp_iam_proposition" "testprop" {
   name                = "TestProposition"
   description         = "Test Proposition"
-  organization_id     = "${hsdp_iam_org.devorg.id}"
+  organization_id     = hsdp_iam_org.devorg.id
   global_reference_id = "some-global-prop-ref"
 }
 ```
@@ -32,6 +32,6 @@ The following attributes are exported:
 
 An existing proposition can be imported using `terraform import hsdp_iam_proposition`, e.g.
 
-```
+```shell
 $ terraform import hsdp_iam_proposition.myprop a-guid
 ```
