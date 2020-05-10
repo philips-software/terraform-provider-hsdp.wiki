@@ -4,11 +4,11 @@ Provides a resource for managing HSDP IAM services of an application under a pro
 
 The following example creates a service
 
-```
+```hcl
 resource "hsdp_iam_service" "testservice" {
   name                = "TESTSERVICE"
   description         = "Test service"
-  application_id      = "${var.app_id}"
+  application_id      = var.app_id
 
   validity            = 12
 
