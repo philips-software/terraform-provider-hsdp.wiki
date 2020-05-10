@@ -4,17 +4,17 @@ Provides a resource for managing HSDP IAM [organizations](https://www.hsdp.io/do
 
 The following example creates an org 
 
-```
+```hcl
 resource "hsdp_iam_org" "testorg" {
   name          = "TestOrg"
   description   = "Test Organization"
-  parent_org_id = "${hsdp_iam_org.myorg.id}"
+  parent_org_id = hsdp_iam_org.myorg.id
 }
 ```
 
 Assuming the following Org exists or has been imported
 
-```
+```hcl
 resource "hsdp_iam_org" "myorg" {
   name        = "MyOrg"
   description = "My IAM Organization"
@@ -41,6 +41,6 @@ The following attributes are exported:
 
 An existing Organization can be imported using `terraform import hsdp_iam_org`, e.g.
 
-```
-$ terraform import hsdp_iam_org.myorg a-guid
+```bash
+terraform import hsdp_iam_org.myorg a-guid
 ```
