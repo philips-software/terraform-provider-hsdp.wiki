@@ -4,7 +4,7 @@ Provides a resource for managing HSDP IAM groups
 
 The following example creates a group
 
-```
+```hcl
 resource "hsdp_iam_group" "tdr_users" {
   managing_organization = hsdp_iam_org.devorg.id
   name                  = "TDR Users"
@@ -17,7 +17,7 @@ resource "hsdp_iam_group" "tdr_users" {
 
 This assumes a role definition exists example:
 
-```
+```hcl
 resource "hsdp_iam_role" "TDRALL" {
   name        = "TDRALL"
   description = "Role for TDR users with ALL access"
@@ -58,6 +58,6 @@ The following attributes are exported:
 
 An existing group can be imported using `terraform import hsdp_iam_group`, e.g.
 
-```
+```shell
 $ terraform import hsdp_iam_group.mygroup a-guid
 ```
