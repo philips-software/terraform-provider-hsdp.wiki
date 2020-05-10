@@ -4,7 +4,7 @@ Provides a resource for managing HSDP IAM permissions
 
 The following example creates a new permission
 
-```
+```hcl
 resource "hsdp_iam_permission" "NEWAPP_ACCESS" {
   name = "NEWAPP.ACCESS"
   description = "permission to access newapp data"
@@ -32,6 +32,6 @@ The following attributes are exported:
 
 An existing proposition can be imported using `terraform import hsdp_iam_permission`, e.g.
 
-```
+```bash
 $ terraform import hsdp_iam_permission.mypermission a-guid
 ```
