@@ -4,7 +4,7 @@ Provides a resource for managing HSDP IAM MFA (Multi Factor Authentication) poli
 
 The following example creates a MFA Policy for an organization
 
-```
+```hcl
 resource "hsdp_iam_mfa_policy" "mymfapolicy" {
   type = "SOFT_OTP"
   organization = var.my_org.id
@@ -14,7 +14,7 @@ resource "hsdp_iam_mfa_policy" "mymfapolicy" {
 ```
 And the example below creates a server OTP MFA Policy for an individual user
 
-```
+```hcl
 resource "hsdp_iam_mfa_policy" "joes_policy" {
   type = "SERVER_OTP"
   user = var.user_joe.id
@@ -46,6 +46,6 @@ The following attributes are exported:
 
 An existing MFA policy can be imported using `terraform import hsdp_iam_mfa_policy`, e.g.
 
-```
+```shell
 $ terraform import hsdp_iam_mfa_policy.mymfapolicy a-guid
 ```
