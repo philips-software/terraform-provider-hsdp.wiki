@@ -2,13 +2,13 @@ Retrieves all available permissions
 
 ## Example Usage
 
-```
+```hcl
 data "hsdp_iam_permissions" "list" {}
 ```
 
-```
+```hcl
 output "all_permissions" {
-   value = "${data.hsdp_iam_permissions.list.permissions}"
+   value = data.hsdp_iam_permissions.list.permissions
 }
 ```
 
