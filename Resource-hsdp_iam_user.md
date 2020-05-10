@@ -6,7 +6,8 @@ Provides a resource for managing HSDP IAM application under a proposition. When 
 ## Example Usage
 
 The following example creates a user. 
-```
+
+```hcl
 resource "hsdp_iam_user" "developer" {
   login           = "developer"
   email           = "developer@1e100.io"
@@ -37,6 +38,6 @@ The following attributes are exported:
 
 An existing user can be imported using `terraform import hsdp_iam_user`, e.g.
 
-```
+```shell
 $ terraform import hsdp_iam_user.developer a-guid
 ```
