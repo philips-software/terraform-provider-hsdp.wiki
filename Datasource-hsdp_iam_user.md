@@ -4,15 +4,15 @@ Provides details of a given HSDP IAM user.
 
 ## Example Usage
 
-```
+```hcl
 data "hsdp_iam_user" "john" {
   username = "john.doe@1e100.io"
 }
 ```
 
-```
+```hcl
 output "johns_uuid" {
-   value = "${data.hsdp_iam_user.john.uuid}"
+   value = data.hsdp_iam_user.john.uuid
 }
 ```
 
