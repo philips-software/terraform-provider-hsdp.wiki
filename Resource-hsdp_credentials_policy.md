@@ -6,14 +6,14 @@ Provides a resource for managing HSDP S3 Credentials policies
 
 The following example creates a new policy
 
-```
+```hcl
 resource "hsdp_credentials_policy" "policy1" {
   product_key = var.credentials_product_key
 
   policy = <<POLICY
 {
   "conditions": {
-    "managingOrganizations": [ "${var.org_id}" ],
+    "managingOrganizations": [ var.org_id ],
     "groups": [ "PublishGroup" ]
   },
   "allowed": {
