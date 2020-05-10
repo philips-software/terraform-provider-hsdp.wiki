@@ -4,14 +4,14 @@ Provides a resource for managing HSDP IAM client of an application under a propo
 
 The following example creates a client
 
-```
+```hcl
 resource "hsdp_iam_client" "testclient" {
   name                = "TESTCLIENT"
   description         = "Test client"
   type                = "Public"
   client_id           = "testclient"
   password            = "Password@123"
-  application_id      = "${hsdp_iam_application.testtapp.id}"
+  application_id      = hsdp_iam_application.testtapp.id
   global_reference_id = "some-ref-here"
   
   scopes = [ "cn", "introspect", "email", "profile" ]
@@ -54,6 +54,6 @@ The following attributes are exported:
 
 An existing client can be imported using `terraform import hsdp_iam_client`, e.g.
 
-```
+```shell
 $ terraform import hsdp_iam_client.myclient a-guid
 ```
