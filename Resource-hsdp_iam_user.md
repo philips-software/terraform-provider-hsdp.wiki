@@ -22,7 +22,8 @@ resource "hsdp_iam_user" "developer" {
 
 The following arguments are supported:
 
-* `username` - (Required) The email address of the user
+* `login` - (Required) The login ID of the user (NEW since v0.4.0)
+* `email` - (Required) The email address of the user
 * `first_name` - (Required) First name of the user
 * `last_name` - (Required) Last name of the user
 * `mobile` - (Required) Mobile number of the user. E.164 format
