@@ -2,19 +2,18 @@ Provides a resource for managing HSDP IAM application under a proposition. When 
 
 >Typically this resource is used to only test account. We highly recommend using the IAM Self serviceUI which HSDP provides for day to day user management tasks
 
-> This resource is marked as **deprecated**
-
 
 ## Example Usage
 
 The following example creates a user. 
 ```
 resource "hsdp_iam_user" "developer" {
-  username        = "developer@1e100.io"
+  login           = "developer"
+  email           = "developer@1e100.io"
   first_name      = "Devel"
   last_name       = "Oper"
   mobile          = "316123456789"
-  organization_id = "${hsdp_iam_org.testdev.id}"
+  organization_id = hsdp_iam_org.testdev.id
 }
 ```
 
