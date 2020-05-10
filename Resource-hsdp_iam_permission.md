@@ -32,6 +32,6 @@ The following attributes are exported:
 
 An existing proposition can be imported using `terraform import hsdp_iam_permission`, e.g.
 
-```bash
-$ terraform import hsdp_iam_permission.mypermission a-guid
+```shell
+terraform import hsdp_iam_permission.mypermission a-guid
 ```
