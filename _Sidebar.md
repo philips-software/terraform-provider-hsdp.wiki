@@ -22,4 +22,5 @@
 * [hsdp\_iam\_role](Resource-hsdp_iam_role)
 * [hsdp\_iam\_service](Resource-hsdp_iam_service)
 * [hsdp\_iam\_user](Resource-hsdp_iam_user)
+* [hsdp\_container\_host](Resource-hsdp_container_host)
 * [hsdp\_credentials\_policy](Resource-hsdp_credentials_policy)
