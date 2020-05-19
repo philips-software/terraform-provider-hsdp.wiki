@@ -1,10 +1,10 @@
-Provides a resource for managing HSDP S3 Credentials policies
+Provides a HSDP Container Host instances
 
-> This resource is only available when `credentials_url` is set in the provider config
+> This resource is only available when the `caertel_*` keys are set in the provider config
 
 ## Example Usage
 
-The following example porvision three (3) new container host instances
+The following example provisions three (3) new container host instances
 
 ```hcl
 resource "hsdp_container_host" "zahadoom" {
