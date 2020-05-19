@@ -4,7 +4,7 @@ Provides a resource for managing HSDP S3 Credentials policies
 
 ## Example Usage
 
-The following example creates three (3) new container hosts instances
+The following example porvision three (3) new container host instances
 
 ```hcl
 resource "hsdp_container_host" "zahadoom" {
