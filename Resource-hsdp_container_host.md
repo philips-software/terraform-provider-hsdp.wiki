@@ -55,7 +55,7 @@ The following arguments are supported:
 
 The following attributes are exported:
 
-* `id` - The ID instance
+* `id` - The instance ID
 * `private_ip` - The private IP address of the instance
 * `role` - The role of the instance. Always `container-host`
 * `subnet` - The subnet the instance was provisioned in.
