@@ -1,6 +1,6 @@
 Provides a HSDP Container Host instances
 
-> This resource is only available when the `caertel_*` keys are set in the provider config
+> This resource is only available when the `cartel_*` keys are set in the provider config
 
 ## Example Usage
 
