@@ -1,4 +1,4 @@
-Provides a HSDP Container Host instances
+Provides HSDP Container Host instances
 
 > This resource is only available when the `cartel_*` keys are set in the provider config
 
