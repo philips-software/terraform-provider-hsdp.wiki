@@ -43,12 +43,18 @@ The following arguments are supported:
 * `scopes` - (Required) Array. List of supported scopes for this client
 * `default_scopes` - (Required) Array. Default scopes. You do not have to specify these explicitly when requesting a token
 * `redirection_uris` - (Required) Array of valid RedirectionURIs for this client
+* `consent_implied` - (Optional) Flag when enabled, the resource owner will not be asked for consent during authorization flows.
+* `access_token_lifetime` - (Optional) Lifetime of the access token in seconds. If not specified, system default life time (1800 secs) will be considered.
+* `refresh_token_lifetime` - (Optional) Lifetime of the refresh token in seconds. If not specified, system default life time (2592000 secs) will be considered.
+* `id_token_lifetime` - (Optional) Lifetime of the jwt token generated in case openid scope is enabled for the client. If not specified, system default life time (3600 secs) will be considered.
 
 ## Attributes Reference
 
 The following attributes are exported:
 
 * `id` - The GUID of the client
+* `disabled` - True if the client is disabled e.g. because the Org is disabled
+
 
 ## Import
 
