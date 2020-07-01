@@ -28,6 +28,14 @@ variable "org_admin_username" {}
 variable "org_admin_password" {}
 variable "shared_key" {}
 variable "secret_key" {}
+variable "cartel_host" {}
+variable "cartel_token" {}
+variable "cartel_secret" {}
+variable "cartel_skip_verify" {}
+variable "cartel_no_tls" {}
+variable "retry_max"
+
+
 
 # Configure the HSDP Provider
 
@@ -56,11 +64,11 @@ The following arguments are supported:
 
 * `environment` - (Optional) The HSDP environment to use within region [client-test, prod]
 
-* `iam_url` - (Optional) IAM API endpoint (e.g. https://iam-client-test.us-east.philips-healthsuite.com).
+* `iam_url` - (Optional) IAM API endpoint (e.g. https://iam-client-test.us-east.philips-healthsuite.com). Auto-discovered when region and environment are specified.
 
-* `idm_url` - (Optioanl) IDM API endpoint (e.g. https://idm-client-test.us-east.philips-healthsuite.com).
+* `idm_url` - (Optioanl) IDM API endpoint (e.g. https://idm-client-test.us-east.philips-healthsuite.com). Auto-discovered when region and environment are specified.
 
-* `credentials_url` - (Optional) S3 Credenials API endpoint (e.g. https://s3creds-client-test.us-east.philips-healthsuite.com)
+* `credentials_url` - (Optional) S3 Credenials API endpoint (e.g. https://s3creds-client-test.us-east.philips-healthsuite.com). Auto-discovered when region and environment are specified.
 
 * `oauth2_client_id` - (Required) The OAuth2 client ID as provided by HSDP
 
@@ -75,6 +83,14 @@ The following arguments are supported:
 * `shared_key` - (Optional) The shared key as provided by HSDP. Actions which require API signing will not work if this value is missing.
 
 * `secret_key` - (Optional) The secret key as provided by HSDP. Actions which require API signing will not work if this value is missing.
+
+* `cartel_host` - (Optional) The cartel host as provided by HSDP. Auto-discovered when region and environment are specified.
+
+* `cartel_token` - (Optional) The cartel token as provided by HSDP.
+
+* `cartel_secret` - (Optional) The cartel secret as provided by HSDP.
+
+* `retry_max` - (Optiona) Integer, when > 0 will use a retry-able HTTP client and retry requests when applicable.
 
 * `debug` - (Optional) If set to true, outputs details on API calls
 
