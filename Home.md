@@ -17,6 +17,8 @@ Use the navigation to the right to read about the available resources.
 # Set the variable values in *.tfvars file
 # or using -var="iam_url=..." CLI option
 
+variable "region" {}
+variable "environment" {}
 variable "iam_url" {}
 variable "idm_url" {}
 variable "oauth2_client_id" {}
@@ -30,6 +32,8 @@ variable "secret_key" {}
 # Configure the HSDP Provider
 
 provider "hsdp" {
+  region             = "us-east"
+  environment        = "client-test"
   iam_url            = var.iam_url
   idm_url            = var.idm_url
   oauth2_client_id   = var.oauth2_client_id
@@ -48,9 +52,13 @@ provider "hsdp" {
 
 The following arguments are supported:
 
-* `iam_url` - (Required) IAM API endpoint (e.g. https://iam-client-test.us-east.philips-healthsuite.com).
+* `region` - (Optional) The HSDP region to use [us-east, eu-west, sa1, ...]
 
-* `idm_url` - (Required) IDM API endpoint (e.g. https://idm-client-test.us-east.philips-healthsuite.com).
+* `environment` - (Optional) The HSDP environment to use within region [client-test, prod]
+
+* `iam_url` - (Optional) IAM API endpoint (e.g. https://iam-client-test.us-east.philips-healthsuite.com).
+
+* `idm_url` - (Optioanl) IDM API endpoint (e.g. https://idm-client-test.us-east.philips-healthsuite.com).
 
 * `credentials_url` - (Optional) S3 Credenials API endpoint (e.g. https://s3creds-client-test.us-east.philips-healthsuite.com)
 
