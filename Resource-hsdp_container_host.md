@@ -41,7 +41,7 @@ The following arguments are supported:
 
 * `name` - (Required) The container host name. Must be unique.
 * `instance_type` - (Optional) The EC2 instance type to use. Default `m5.large`
-* `instance_role - (Optional) The role to use. Default `container-host` (other values: `vanilla`, `base`)
+* `instance_role` - (Optional) The role to use. Default `container-host` (other values: `vanilla`, `base`)
 * `volume_type` - (Optional) The EBS volume type.
 * `iops` - (Optional) Number of IOPs to provision.
 * `protect` - (Optional) Boolean when set will enable protection for container host.
