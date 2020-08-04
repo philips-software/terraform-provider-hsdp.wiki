@@ -41,6 +41,7 @@ The following arguments are supported:
 
 * `name` - (Required) The container host name. Must be unique.
 * `instance_type` - (Optional) The EC2 instance type to use. Default `m5.large`
+* `instance_role - (Optional) The role to use. Default `container-host` (other values: `vanilla`, `base`)
 * `volume_type` - (Optional) The EBS volume type.
 * `iops` - (Optional) Number of IOPs to provision.
 * `protect` - (Optional) Boolean when set will enable protection for container host.
@@ -57,7 +58,7 @@ The following attributes are exported:
 
 * `id` - The instance ID
 * `private_ip` - The private IP address of the instance
-* `role` - The role of the instance. Always `container-host`
+* `role` - The role of the instance.
 * `subnet` - The subnet the instance was provisioned in.
 * `vpc` - The VPC the instance was provisioned in.
 * `zone` - The Zone the instance was provisioned in.
