@@ -74,9 +74,13 @@ The following arguments are supported:
 
 * `oauth2_password` - (Required) The OAuth2 password as provided by HSDP
 
-* `org_admin_username` - (Required) Your IAM admin username.
+* `service_id` - (Optional) The service ID to use for IAM org admin operations (conflicts with: `org_admin_username`)
 
-* `org_admin_password` - (Required) Your IAM admin passowrd.
+* `service_private_key` - (Optional) The service private key to use for IAM org admin operations (conflicts with: `org_admin_password`)
+
+* `org_admin_username` - (Optional) Your IAM admin username.
+
+* `org_admin_password` - (Optional) Your IAM admin passowrd.
 
 * `org_id` - (Optional) Your IAM root ORG id as provided by HSDP
 
